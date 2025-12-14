@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>موقع دفا</title>
+
+  <style>
+    :root{--accent:#2ea44f;--bg:#f7f7f8}
+    body{
+      font-family:"Segoe UI",Tahoma,Arial,sans-serif;
+      background:var(--bg);
+      margin:0;
+      padding:10px;
+      color:#222
+    }
+
+    .container{
+      max-width:980px;
+      margin:0 auto;
+      background:#fff;
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 6px 20px rgba(0,0,0,0.06)
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      gap:16px
+    }
+
+    header img.logo{
+      width:126px;
+      height:126px;
+      object-fit:contain;
+      border-radius:12px
+    }
+
+    header h1 {
+      font-size: 60px;       /* حجم أكبر */
+      font-weight: bold;     
+      letter-spacing: 20px;   /* مسافة بين الحروف لتصبح أطول */
+      color: #2ea44f;        /* لون مميز */
+      margin:0;}
+
+    .intro{
+      display:flex;
+      gap:20px;
+      margin-top:18px
+    }
+
+    .intro .text{flex:1}
+
+    .intro img.hero{
+      width:160px;
+      height:160px;
+      object-fit:contain;
+      border-radius:12px
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:18px
+    }
+
+    table thead th{
+      background:var(--accent);
+      color:#fff;
+      padding:10px;
+      text-align:right
+    }
+
+    table tbody td{
+      padding:12px;
+      border:1px solid #eee;
+      background:#fff
+    }
+
+    .three-cols{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:12px;
+      margin-top:18px
+    }
+
+    .card{
+      background:#fafafa;
+      padding:12px;
+      border-radius:8px;
+      border:1px solid #eee
+    }
+
+    .numbers{
+      margin-top:12px
+    }
+
+    .numbers div{
+      background:#fff;
+      padding:10px;
+      border-radius:6px;
+      margin-bottom:8px;
+      border:1px dashed #ddd
+    }
+
+    /* الصورة */
+    .media-block img,
+    .media-block video{
+  width:100%;         /* يحتل كل عرض الحاوية */
+  max-width:920px;    /* أقصى عرض */
+  height:940px;       /* الطول الجديد */
+  object-fit:cover;   /* يحافظ على النسبة ويملأ الإطار */
+  border-radius:12px;
+  margin-top:15px;
+}
+
+    .media-block{
+      text-align:center;
+      margin-top:40px
+    }
+
+    .footer{
+      margin-top:30px;
+      text-align:center;
+      color:#666;
+      font-size:14px
+    }
+
+    /* responsive */
+    @media (max-width:800px){
+      .three-cols{grid-template-columns:1fr}
+      .intro{flex-direction:column}
+      .intro img.hero{width:100%;height:auto}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- الهيدر -->
+    <header>
+      <img class="logo" src="dafa.jpeg" alt="لوغو دفا">
+      <div>
+        <h1>دفا</h1>
+        <p style="margin:8px 0 0;color:#555">
+          من علاج المرضى، وإطعام الجائع، وسداد الدين و دعم المبادرات الخيرية
+        </p>
+      </div>
+    </header>
+
+    <!-- وصف الموقع + صورة توضيحية -->
+    <section class="intro">
+      <div class="text">
+        <h2>وصف الموقع</h2>
+        <p>
+          يمكن للموقع استقبال التبرعات، تسجيل المتبرعين،
+          عرض الحالات المستحقة، وتنسيق المتطوعين.
+        </p>
+
+        <!-- صورة توضيحية -->
+        <div class="media-block">
+          <h3>صورة توضيحية</h3>
+          <img src="photo...jpeg" alt="صورة دفا">
+        </div>
+      </div>
+
+      <div style="width:260px">
+        <div class="card">
+          <strong>أرقام الدعم</strong>
+          <div class="numbers">
+            <div>0100000000</div>
+            <div>011111111111</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- جدول المستحق -->
+    <h3>صفحة المستحق</h3>
+    <table>
+      <thead>
+        <tr><th>معلومات</th><th>تفاصيل</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>الاسم رباعي</td><td>محمد أحمد علي محمد</td></tr>
+        <tr><td>وصل أو روشتة</td><td>مرفق / لا يوجد</td></tr>
+        <tr><td>صورة البطاقة</td><td>تم الإضافة</td></tr>
+        <tr><td>رقم الهاتف</td><td>01xxxxxxxx</td></tr>
+        <tr><td>العنوان</td><td>محافظة - مدينة - عنوان</td></tr>
+      </tbody>
+    </table>
+
+    <!-- جدول المتبرع -->
+    <h3>صفحة المتبرع</h3>
+    <table>
+      <thead>
+        <tr><th>اسم الحالة</th><th>نوع الدعم</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>حالة 1</td><td>أدوية</td></tr>
+        <tr><td>حالة 2</td><td>إطعام</td></tr>
+        <tr><td>حالة 3</td><td>سداد دين</td></tr>
+      </tbody>
+    </table>
+
+    <!-- المتطوع -->
+    <h3>صفحة المتطوع</h3>
+    <div class="three-cols">
+      <div class="card">
+        <h4>الشروط الأساسية</h4>
+        <ol>
+          <li>الرغبة الصادقة في المساعدة</li>
+          <li>الالتزام بالمواعيد</li>
+          <li>السرية التامة</li>
+          <li>الالتزام بسياسة الموقع</li>
+          <li>العمل الجماعي</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h4>التواصل</h4>
+        <div class="numbers">
+          <div>0100000000</div>
+          <div>011111111111</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>أنواع الدعم</h4>
+        <p>أدوية • إطعام • سداد دين • تبرعات نقدية</p>
+      </div>
+    </div>
+
+    <!-- الفيديو آخر شيء قبل الفوتر -->
+    <div class="media-block">
+      <h3>فيديو تعريفي</h3>
+      <video controls>
+        <source src="video...mp4" type="video/mp4">
+        المتصفح لا يدعم تشغيل الفيديو
+      </video>
+    </div>
+
+    <!-- الفوتر -->
+    <div class="footer">
+      © 2025 دفا — جميع الحقوق محفوظة
+    </div>
+
+  </div>
+</body>
+</html>
